@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma Belle Flores - Floricultura Elegante</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <i class="fas fa-leaf logo-icon"></i>
+        <h1>Ma Belle Flores</h1>
+      </div>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Início</a></li>
+          <li><a href="#produtos" class="nav-link">Arranjos e Buquês</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <div class="icon-item">
+          <i class="fas fa-heart"></i>
+          <span class="icon-count" id="favoritos-count">0</span>
+        </div>
+        <div class="icon-item">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="icon-count" id="carrinho-count">0</span>
+        </div>
+        <button class="btn-login">Entrar</button>
+        <div class="user-icon">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <!-- Menu Hamburguer -->
+      <div class="menu-hamburguer">
+        <div class="hamburguer" id="hamburguer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="menu-mobile" id="menu-mobile">
+    <ul class="menu-mobile-list">
+      <li><a href="#home" class="nav-link-mobile active">Início</a></li>
+      <li><a href="#produtos" class="nav-link-mobile">Arranjos e Buquês</a></li>
+      <li><a href="#sobre" class="nav-link-mobile">Sobre</a></li>
+      <li><a href="#depoimentos" class="nav-link-mobile">Depoimentos</a></li>
+      <li><a href="#contato" class="nav-link-mobile">Contato</a></li>
+      <li><button class="btn-login-mobile">Entrar</button></li>
+    </ul>
+  </div>
+
+  <!-- Overlay para fechar o menu -->
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h2 class="hero-title">Beleza Natural em Cada Pétala</h2>
+      <p class="hero-subtitle">Arranjos florais exclusivos para momentos especiais</p>
+      <a href="#produtos" class="btn-primary">Explorar Coleção</a>
+    </div>
+  </section>
+
+  <!-- Produtos -->
+  <section class="produtos" id="produtos">
+    <div class="container">
+      <h2 class="section-title">Nossos Arranjos e Buquês</h2>
+      <div class="produtos-grid">
+        <div class="produto-card">
+          <img src="src/img/buque-romantico1.webp" alt="Buquê Romântico">
+          <div class="produto-info">
+            <h3>Buquê Romântico</h3>
+            <p>Arranjo com rosas vermelhas e brancas</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 129,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(24)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+        <div class="produto-card">
+          <img src="src/img/arranjo-elegante1.webp" alt="Arranjo Elegante">
+          <div class="produto-info">
+            <h3>Arranjo Elegante</h3>
+            <p>Mistura de lírios e orquídeas</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 189,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(18)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+        <div class="produto-card">
+          <img src="src/img/buque-vibrante1.webp" alt="Buquê Vibrante">
+          <div class="produto-info">
+            <h3>Buquê Vibrante</h3>
+            <p>Cores intensas para expressar sentimentos</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 99,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>(31)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+        <div class="produto-card">
+          <img src="src/img/arranjo-minimalista1.webp" alt="Arranjo Minimalista">
+          <div class="produto-info">
+            <h3>Arranjo Minimalista</h3>
+            <p>Design clean e sofisticado</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 159,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>(15)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+        <div class="produto-card">
+          <img src="src/img/buque-primavera1.webp" alt="Buquê Primavera">
+          <div class="produto-info">
+            <h3>Buquê Primavera</h3>
+            <p>Flores coloridas da estação</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 119,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(27)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+        <div class="produto-card">
+          <img src="src/img/arranjo-tropical1.webp" alt="Arranjo Tropical">
+          <div class="produto-info">
+            <h3>Arranjo Tropical</h3>
+            <p>Flores exóticas e vibrantes</p>
+            <div class="produto-preco-avaliacao">
+              <div class="produto-preco">R$ 229,90</div>
+              <div class="produto-avaliacao-card">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(22)</span>
+              </div>
+            </div>
+            <div class="produto-actions">
+              <button class="btn-favoritar"><i class="far fa-heart"></i></button>
+              <button class="btn-adicionar">Adicionar ao Carrinho</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-content">
+        <div class="sobre-texto">
+          <h2 class="section-title">Sobre a Ma Belle Flores</h2>
+          <p>Há mais de 15 anos cuidando da beleza e elegância dos momentos mais importantes da sua vida. Nossa
+            floricultura combina tradição e inovação para criar arranjos únicos.</p>
+          <p>Trabalhamos com as mais nobres flores e plantas, selecionadas cuidadosamente para garantir a máxima
+            qualidade e durabilidade.</p>
+          <ul class="sobre-lista">
+            <li><i class="fas fa-check"></i> Flores frescas diariamente</li>
+            <li><i class="fas fa-check"></i> Entrega em todo o município</li>
+            <li><i class="fas fa-check"></i> Atendimento personalizado</li>
+            <li><i class="fas fa-check"></i> Arranjos para todos os eventos</li>
+          </ul>
+        </div>
+        <div class="sobre-imagem">
+          <img src="src/img/ma-belle-flores.webp" alt="Floricultura Ma Belle Flores">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <h2 class="section-title section-title-branco">O que Nossos Clientes Dizem</h2>
+      <div class="depoimentos-container">
+        <div class="depoimento-card">
+          <div class="depoimento-avaliacao">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-texto">"O buquê de aniversário foi perfeito! As flores estavam fresquíssimas e o arranjo
+            superou minhas expectativas."</p>
+          <div class="depoimento-autor">
+            <div class="autor-foto">
+              <img src="src/img/avatar1.webp" alt="Mariana Silva">
+            </div>
+            <div class="autor-info">
+              <h4>Mariana Silva</h4>
+              <p>Cliente desde 2020</p>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-avaliacao">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-texto">"Serviço impecável para o meu casamento. Cada detalhe foi cuidadosamente pensado.
+            Recomendo demais!"</p>
+          <div class="depoimento-autor">
+            <div class="autor-foto">
+              <img src="src/img/avatar3.webp" alt="Carlos Oliveira">
+            </div>
+            <div class="autor-info">
+              <h4>Carlos Oliveira</h4>
+              <p>Evento corporativo</p>
+            </div>
+          </div>
+        </div>
+        <div class="depoimento-card">
+          <div class="depoimento-avaliacao">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="depoimento-texto">"Compro flores aqui há mais de 3 anos. A qualidade é sempre excelente e o
+            atendimento é personalizado."</p>
+          <div class="depoimento-autor">
+            <div class="autor-foto">
+              <img src="src/img/avatar2.webp" alt="Fernanda Costa">
+            </div>
+            <div class="autor-info">
+              <h4>Fernanda Costa</h4>
+              <p>Cliente VIP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <h2 class="section-title">Entre em Contato</h2>
+      <div class="contato-content">
+        <div class="contato-info">
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h3>Endereço</h3>
+              <p>Rua das Flores, 123, Centro - Cuiabá-MT</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h3>Telefone</h3>
+              <p>(65) 99999-9999</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h3>E-mail</h3>
+              <p>contato@mabelleflores.com.br</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <h3>Horário de Funcionamento</h3>
+              <p>Seg-Sáb: 8h às 18h | Dom: 8h às 12h</p>
+            </div>
+          </div>
+        </div>
+        <form class="contato-form">
+          <input type="text" placeholder="Seu nome" required>
+          <input type="email" placeholder="Seu e-mail" required>
+          <input type="tel" placeholder="Seu telefone">
+          <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-col">
+          <div class="logo">
+            <i class="fas fa-leaf logo-icon"></i>
+            <h3>Ma Belle Flores</h3>
+          </div>
+          <p>Beleza natural para os momentos mais especiais da sua vida.</p>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Links Rápidos</h4>
+          <ul>
+            <li><a href="#home">Início</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categorias</h4>
+          <ul>
+            <li><a href="#">Buquês</a></li>
+            <li><a href="#">Arranjos</a></li>
+            <li><a href="#">Plantas</a></li>
+            <li><a href="#">Presentes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Newsletter</h4>
+          <p>Receba nossas promoções e novidades</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Seu e-mail" required>
+            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Cuiabá-MT &copy; 2010 Ma Belle Flores. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="src/api/data.js"></script>
+  <script src="src/js/script.js"></script>
+</body>
+</html>

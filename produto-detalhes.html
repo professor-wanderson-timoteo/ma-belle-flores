@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes do Produto - Ma Belle Flores</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Lato:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <i class="fas fa-leaf logo-icon"></i>
+        <h1>Ma Belle Flores</h1>
+      </div>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Início</a></li>
+          <li><a href="index.html#produtos" class="nav-link active">Arranjos e Buquês</a></li>
+          <li><a href="index.html#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="index.html#depoimentos" class="nav-link">Depoimentos</a></li>
+          <li><a href="index.html#contato" class="nav-link">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="header-icons">
+        <div class="icon-item">
+          <i class="fas fa-heart"></i>
+          <span class="icon-count" id="favoritos-count">0</span>
+        </div>
+        <div class="icon-item">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="icon-count" id="carrinho-count">0</span>
+        </div>
+        <button class="btn-login">Entrar</button>
+        <div class="user-icon">
+          <i class="fas fa-user"></i>
+        </div>
+      </div>
+      <!-- Menu Hamburguer -->
+      <div class="menu-hamburguer">
+        <div class="hamburguer" id="hamburguer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="menu-mobile" id="menu-mobile">
+    <ul class="menu-mobile-list">
+      <li><a href="index.html#home" class="nav-link-mobile">Início</a></li>
+      <li><a href="index.html#produtos" class="nav-link-mobile active">Arranjos e Buquês</a></li>
+      <li><a href="index.html#sobre" class="nav-link-mobile">Sobre</a></li>
+      <li><a href="index.html#depoimentos" class="nav-link-mobile">Depoimentos</a></li>
+      <li><a href="index.html#contato" class="nav-link-mobile">Contato</a></li>
+      <li><button class="btn-login-mobile">Entrar</button></li>
+    </ul>
+  </div>
+
+  <!-- Overlay para fechar o menu -->
+  <div class="menu-overlay" id="menu-overlay"></div>
+
+  <!-- Botão Voltar -->
+  <div class="voltar-container">
+    <a href="index.html" class="btn-voltar">
+      <i class="fas fa-arrow-left"></i> Voltar
+    </a>
+  </div>
+
+  <!-- Detalhes do Produto -->
+  <section class="produto-detalhes">
+    <div class="container">
+      <div class="produto-detalhes-content">
+        <!-- Galeria de Imagens -->
+        <div class="produto-galeria">
+          <div class="imagem-principal">
+            <img id="imagem-principal" src="" alt="Imagem Principal do Produto">
+          </div>
+          <div class="miniaturas" id="miniaturas-container">
+            <!-- Miniaturas serão inseridas aqui pelo JavaScript -->
+          </div>
+        </div>
+
+        <!-- Informações do Produto -->
+        <div class="produto-info-detalhes">
+          <h1 id="produto-nome"></h1>
+          <div class="produto-avaliacao">
+            <div class="estrelas" id="estrelas-produto">
+              <!-- Estrelas serão inseridas aqui pelo JavaScript -->
+            </div>
+            <span id="num-avaliacoes"></span>
+          </div>
+          <p class="produto-preco-detalhes" id="produto-preco"></p>
+          <p class="produto-descricao" id="produto-descricao"></p>
+
+          <div class="produto-caracteristicas">
+            <h3>Características:</h3>
+            <ul id="caracteristicas-lista">
+              <!-- Características serão inseridas aqui pelo JavaScript -->
+            </ul>
+          </div>
+
+          <div class="produto-estoque">
+            <span id="estoque-info"></span>
+          </div>
+
+          <div class="produto-acoes">
+            <button class="btn-adicionar-carrinho" id="btn-adicionar-carrinho">
+              <i class="fas fa-shopping-cart"></i> Adicionar ao Carrinho
+            </button>
+            <button class="btn-comprar" id="btn-comprar">
+              Comprar Agora
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos Relacionados -->
+  <section class="produtos-relacionados">
+    <div class="container">
+      <h2 class="section-title">Você também pode gostar</h2>
+      <div class="produtos-grid" id="produtos-relacionados">
+        <!-- Produtos relacionados serão inseridos aqui pelo JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="src/api/data.js"></script>
+  <script src="src/js/produto-detalhes.js"></script>
+</body>
+</html>
